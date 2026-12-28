@@ -13,7 +13,7 @@ The app does not process payments.
 
 You need a free [GitHub](https://github.com) and [Vercel](https://vercel.com) account. No developer tools are needed on your computer. Vercel sometimes renames its menus, so look for the closest match if a label differs.
 
-1. **Import the project.** In Vercel, choose **Add New**, then **Project**. Pick this repository and press **Deploy**. Leave all settings as they are. The site will open with an "Almost ready" message, which is expected.
+1. **Import the project.** In Vercel, choose **Add New**, then **Project**. Pick this repository, check that the framework says Next.js, leave the other settings as they are and press **Deploy**. The site will open with an "Almost ready" message, which is expected.
 2. **Add storage.** Open the project in Vercel and go to **Storage**, then **Create Database**. Choose **Upstash**, then **Redis**, and the free plan. Pick a region in Europe if you can. When asked, connect it to this project for all environments and leave the custom prefix empty. This adds `KV_REST_API_URL` and `KV_REST_API_TOKEN` for you.
 3. **Get a key for reading photos.** (You can skip steps 3 and 4 and type bills in by hand.) Sign in to the [Claude Console](https://platform.claude.com), add a small amount of credit and **set a low monthly spend limit** under Billing or Limits. Then create an API key and copy it.
 4. **Add the key to Vercel.** In the project, go to **Settings**, then **Environment Variables**. Add one named `ANTHROPIC_API_KEY`, paste the key as the value, and save. Never put the key in the code, a chat or an email.
